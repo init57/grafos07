@@ -1,0 +1,10 @@
+C:\Users\Usuario\source\repos\ProyectoMetro\ProyectoMetro\bin\Debug\ProyectoMetro.exe.config
+C:\Users\Usuario\source\repos\ProyectoMetro\ProyectoMetro\bin\Debug\ProyectoMetro.exe
+C:\Users\Usuario\source\repos\ProyectoMetro\ProyectoMetro\bin\Debug\ProyectoMetro.pdb
+C:\Users\Usuario\source\repos\ProyectoMetro\ProyectoMetro\bin\Debug\Clases.dll
+C:\Users\Usuario\source\repos\ProyectoMetro\ProyectoMetro\bin\Debug\Clases.pdb
+C:\Users\Usuario\source\repos\ProyectoMetro\ProyectoMetro\obj\Debug\ProyectoMetro.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\ProyectoMetro\ProyectoMetro\obj\Debug\ProyectoMetro.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\ProyectoMetro\ProyectoMetro\obj\Debug\Proyecto.539F9CE9.Up2Date
+C:\Users\Usuario\source\repos\ProyectoMetro\ProyectoMetro\obj\Debug\ProyectoMetro.exe
+C:\Users\Usuario\source\repos\ProyectoMetro\ProyectoMetro\obj\Debug\ProyectoMetro.pdb
